@@ -1,4 +1,4 @@
-# Joeverhn Dual - Updated README
+# Joeverhn Dual - Production v1
 
 Name: Joeverhn Dual
 
