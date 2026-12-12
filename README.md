@@ -1,5 +1,7 @@
-Joeverhn Dual
+# Joeverhn Dual - Updated README
 
-2023-154271
+Name: Joeverhn Dual
 
-December 12, 2026
+Intern ID: 2023-154271
+
+Date: December 12, 2026
