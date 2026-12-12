@@ -1,4 +1,4 @@
-# Joeverhn Dual - Production + Feature (2023-154271git add README.md)
+# Joeverhn Dual - Production + Feature (2023-154271)
 
 Name: Joeverhn Dual
 
